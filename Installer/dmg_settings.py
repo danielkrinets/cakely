@@ -1,0 +1,23 @@
+# dmgbuild settings: dmgbuild -s dmg_settings.py -D app=PATH "Cakely" Cakely.dmg
+import os
+app = defines.get("app")
+appname = os.path.basename(app)
+format = "UDZO"
+filesystem = "HFS+"
+files = [app]
+symlinks = {"Applications": "/Applications"}
+icon = defines.get("volicon")
+badge_icon = None
+icon_locations = {appname: (170, 215), "Applications": (490, 215)}
+background = defines.get("background")
+show_status_bar = False
+show_tab_view = False
+show_toolbar = False
+show_pathbar = False
+show_sidebar = False
+window_rect = ((200, 120), (660, 420))
+default_view = "icon-view"
+show_icon_preview = False
+arrange_by = None
+icon_size = 112
+text_size = 13

@@ -1,0 +1,43 @@
+name: CakelyPrototype
+options:
+  bundleIdPrefix: app.cakely
+  developmentLanguage: en
+  deploymentTarget:
+    macOS: "14.0"
+targets:
+  CakelyPrototype:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+    entitlements:
+      path: Cakely.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.files.user-selected.read-write: true
+        com.apple.security.files.bookmarks.app-scope: true
+    settings:
+      base:
+        PRODUCT_NAME: Cakely
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # TODO: set your final bundle ID; it must match the app record in App Store Connect.
+        PRODUCT_BUNDLE_IDENTIFIER: app.cakely.mac
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Cakely
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSHumanReadableCopyright: "© 2026 Cakely"
+        MARKETING_VERSION: "0.2"
+        CURRENT_PROJECT_VERSION: "2"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        ENABLE_HARDENED_RUNTIME: YES
+schemes:
+  Cakely:
+    build:
+      targets:
+        CakelyPrototype: all
+    run:
+      config: Debug

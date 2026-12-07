@@ -1,0 +1,37 @@
+Cakely — Source-Available License
+
+Copyright (c) 2026 Daniel Krinets. All rights reserved.
+
+The source code in this repository is published so that people can read it,
+check how Cakely works and suggest improvements. Publishing it does not make
+it open source and does not grant any license except the narrow permissions
+below.
+
+You MAY:
+  1. View and read the source code on GitHub.
+  2. Download or clone it only to read it and to prepare a contribution
+     (an issue or pull request) to this repository.
+  3. Use the official, free builds of Cakely that the author publishes.
+
+You may NOT, without prior written permission from the copyright holder:
+  1. Copy, modify, translate, adapt or create derivative works of the code,
+     the design, the icons, the name "Cakely" or the logo.
+  2. Build, publish, distribute, sell, sublicense or host the app or any part
+     of it, modified or not, under any name, free or paid, in any store or
+     on any website.
+  3. Use any part of the code in another product or project.
+  4. Remove or alter this notice.
+
+Contributions: by submitting a pull request, issue text or other material to
+this repository, you agree that the copyright holder may use, modify and
+distribute it as part of Cakely under any terms, and you confirm you have the
+right to grant this.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+USE OF THE SOFTWARE.
+
+For permissions, write to the author through GitHub:
+https://github.com/danielkrinets

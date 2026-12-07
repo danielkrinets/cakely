@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cakely — что занимает место на Mac</title>
+<meta name="description" content="Cakely сканирует диск или папку и показывает, что занимает место на Mac: списком, картой блоков и кругом. Лишнее — в Корзину. macOS 14 и новее, Apple Silicon и Intel.">
+<meta name="theme-color" content="#131314">
+<meta property="og:title" content="Cakely — что занимает место на Mac">
+<meta property="og:description" content="Папки по размеру, карта блоков и круговая диаграмма. Лишнее — в Корзину.">
+<meta property="og:image" content="assets/logo-256.png">
+<link rel="icon" href="assets/cake.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Cakely, наверх">
+      <svg class="cake cake--nav" viewBox="0 0 128 96" aria-hidden="true"><g class="cake-body">
+<path d="M81.86 58.18A42 18 0 0 1 14 44L14 78A42 18 0 0 0 81.86 92.18Z"/><path d="M56 44L95.94 38.44L95.94 72.44L56 78Z"/><path d="M56 44L81.86 58.18A42 18 0 1 1 95.94 38.44Z"/><path d="M14 61A42 18 0 0 0 81.86 75.18" fill="none"/><path d="M56 61L95.94 55.44" fill="none"/>
+</g>
+<g class="cake-slice" style="--sx:0.96;--sy:0.29">
+<path d="M98 44A42 18 0 0 1 81.86 58.18L81.86 92.18A42 18 0 0 0 98 78Z"/><path d="M56 44L81.86 58.18L81.86 92.18L56 78Z"/><path d="M56 44L95.94 38.44A42 18 0 0 1 81.86 58.18Z"/><path d="M98 61A42 18 0 0 1 81.86 75.18" fill="none"/><path d="M56 61L81.86 75.18" fill="none"/>
+</g></svg>
+      <span class="brand-name">Cakely</span>
+    </a>
+    <nav class="nav-links" aria-label="Разделы">
+      <a href="#how">Как это работает</a>
+      <a href="#views">Блоки и круг</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#support">Поддержка</a>
+    </nav>
+    <a class="btn btn--small btn--primary" href="Cakely.dmg" download>Скачать</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 class="hero-title">Посмотрите, что съело место на&nbsp;Mac</h1>
+      <p class="hero-sub">Cakely сканирует диск или папку и раскладывает всё по размеру: списком, блоками или кругом. Лишнее отправляется в Корзину, откуда его можно вернуть.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="Cakely.dmg" download>
+          <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Скачать бесплатно
+        </a>
+      </div>
+      <p class="hero-meta">Бесплатно и без рекламы. macOS 14 и новее, Apple Silicon и Intel.</p>
+    </div>
+
+    <figure class="hero-visual" aria-describedby="hero-cap">
+      <div class="plate">
+        <div class="sb-wrap">
+          <svg class="sunburst" viewBox="0 0 400 400" role="img" aria-labelledby="sb-title">
+<title id="sb-title">Пример круговой диаграммы диска Macintosh HD: 372 ГБ</title>
+<defs><mask id="sb-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400"><circle id="sb-sweep" cx="200" cy="200" r="100" fill="none" stroke="#fff" stroke-width="210" pathLength="1" stroke-dasharray="1 2" transform="rotate(-90 200 200)"/></mask></defs>
+<g class="sb-rings" mask="url(#sb-mask)"><g class="sb-seg" data-name="Библиотека" data-size="96" style="--dx:-0.32;--dy:0.95;--c:#C6A0F6" tabindex="-1"><path class="sb-r1" d="M261.12 317A132 132 0 0 1 80.06 255.11L132.76 230.9A74 74 0 0 0 234.26 265.59Z" fill="#C6A0F6"/><path class="sb-r2" d="M288.9 370.18A192 192 0 0 1 191.9 391.83L194.34 333.88A134 134 0 0 0 262.04 318.77Z" fill="#C6A0F6" fill-opacity="0.78"><title>Containers, 31 ГБ</title></path><path class="sb-r2" d="M191.9 391.83A192 192 0 0 1 108.24 368.66L135.96 317.71A134 134 0 0 0 194.34 333.88Z" fill="#C6A0F6" fill-opacity="0.6"><title>Application Support, 27 ГБ</title></path><path class="sb-r2" d="M108.24 368.66A192 192 0 0 1 53.27 323.83L97.59 286.42A134 134 0 0 0 135.96 317.71Z" fill="#C6A0F6" fill-opacity="0.46"><title>Caches, 22 ГБ</title></path><path class="sb-r2" d="M53.27 323.83A192 192 0 0 1 25.53 280.16L78.24 255.95A134 134 0 0 0 97.59 286.42Z" fill="#C6A0F6" fill-opacity="0.34"><title>ещё 4 папки, 16 ГБ</title></path></g><g class="sb-seg" data-name="Фото" data-size="72" style="--dx:-0.98;--dy:-0.18;--c:#81C9B9" tabindex="-1"><path class="sb-r1" d="M80.06 255.11A132 132 0 0 1 106.66 106.66L147.67 147.67A74 74 0 0 0 132.76 230.9Z" fill="#81C9B9"/><path class="sb-r2" d="M25.53 280.16A192 192 0 0 1 51.2 78.67L96.15 115.32A134 134 0 0 0 78.24 255.95Z" fill="#81C9B9" fill-opacity="0.78"><title>Медиатека, 66 ГБ</title></path><path class="sb-r2" d="M51.2 78.67A192 192 0 0 1 64.24 64.24L105.25 105.25A134 134 0 0 0 96.15 115.32Z" fill="#81C9B9" fill-opacity="0.6"><title>ещё 2 папки, 6 ГБ</title></path></g><g class="sb-seg" data-name="Программы" data-size="64" style="--dx:-0.24;--dy:-0.97;--c:#8AB4F8" tabindex="-1"><path class="sb-r1" d="M106.66 106.66A132 132 0 0 1 238.45 73.72L221.56 129.21A74 74 0 0 0 147.67 147.67Z" fill="#8AB4F8"/><path class="sb-r2" d="M64.24 64.24A192 192 0 0 1 113.99 28.34L139.97 80.2A134 134 0 0 0 105.25 105.25Z" fill="#8AB4F8" fill-opacity="0.78"><title>Xcode, 19 ГБ</title></path><path class="sb-r2" d="M113.99 28.34A192 192 0 0 1 162.94 11.61L174.14 68.52A134 134 0 0 0 139.97 80.2Z" fill="#8AB4F8" fill-opacity="0.6"><title>Игры, 16 ГБ</title></path><path class="sb-r2" d="M162.94 11.61A192 192 0 0 1 255.93 16.33L239.03 71.81A134 134 0 0 0 174.14 68.52Z" fill="#8AB4F8" fill-opacity="0.46"><title>ещё 38 программ, 29 ГБ</title></path></g><g class="sb-seg" data-name="Документы" data-size="41" style="--dx:0.6;--dy:-0.8;--c:#F28B82" tabindex="-1"><path class="sb-r1" d="M238.45 73.72A132 132 0 0 1 310.22 127.36L261.79 159.28A74 74 0 0 0 221.56 129.21Z" fill="#F28B82"/><path class="sb-r2" d="M255.93 16.33A192 192 0 0 1 323.83 53.27L286.42 97.59A134 134 0 0 0 239.03 71.81Z" fill="#F28B82" fill-opacity="0.78"><title>Проекты, 24 ГБ</title></path><path class="sb-r2" d="M323.83 53.27A192 192 0 0 1 344.62 73.71L300.93 111.86A134 134 0 0 0 286.42 97.59Z" fill="#F28B82" fill-opacity="0.6"><title>Сканы, 9 ГБ</title></path><path class="sb-r2" d="M344.62 73.71A192 192 0 0 1 360.31 94.34L311.89 126.26A134 134 0 0 0 300.93 111.86Z" fill="#F28B82" fill-opacity="0.46"><title>ещё 6 папок, 8 ГБ</title></path></g><g class="sb-seg sb-slice" data-name="Загрузки" data-size="38" style="--dx:0.97;--dy:-0.26;--c:#F2B37A" tabindex="-1"><path class="sb-r1" d="M310.22 127.36A132 132 0 0 1 331.77 207.8L273.87 204.37A74 74 0 0 0 261.79 159.28Z" fill="#F2B37A"/><path class="sb-r2" d="M360.31 94.34A192 192 0 0 1 383.67 144.07L328.19 160.97A134 134 0 0 0 311.89 126.26Z" fill="#F2B37A" fill-opacity="0.78"><title>Установщики, 17 ГБ</title></path><path class="sb-r2" d="M383.67 144.07A192 192 0 0 1 391.45 185.42L333.61 189.82A134 134 0 0 0 328.19 160.97Z" fill="#F2B37A" fill-opacity="0.6"><title>Видео, 13 ГБ</title></path><path class="sb-r2" d="M391.45 185.42A192 192 0 0 1 391.66 211.34L333.77 207.92A134 134 0 0 0 333.61 189.82Z" fill="#F2B37A" fill-opacity="0.46"><title>ещё 41 файл, 8 ГБ</title></path></g><g class="sb-seg" data-name="Система" data-size="34" data-note="защищено macOS" style="--dx:0.94;--dy:0.34;--c:#5F6368" tabindex="-1"><path class="sb-r1" d="M331.77 207.8A132 132 0 0 1 306.4 278.13L259.65 243.8A74 74 0 0 0 273.87 204.37Z" fill="#5F6368"/><path class="sb-r2" d="M391.66 211.34A192 192 0 0 1 354.76 313.64L308.01 279.31A134 134 0 0 0 333.77 207.92Z" fill="#5F6368" fill-opacity="0.78"><title>macOS, 34 ГБ</title></path></g><g class="sb-seg" data-name="Музыка" data-size="18" style="--dx:0.71;--dy:0.71;--c:#A8C7FA" tabindex="-1"><path class="sb-r1" d="M306.4 278.13A132 132 0 0 1 278.13 306.4L243.8 259.65A74 74 0 0 0 259.65 243.8Z" fill="#A8C7FA"/><path class="sb-r2" d="M354.76 313.64A192 192 0 0 1 313.64 354.76L279.31 308.01A134 134 0 0 0 308.01 279.31Z" fill="#A8C7FA" fill-opacity="0.78"><title>Медиатека, 18 ГБ</title></path></g><g class="sb-seg" data-name="ещё 5 папок" data-size="9" style="--dx:0.53;--dy:0.85;--c:#3C4043" tabindex="-1"><path class="sb-r1" d="M278.13 306.4A132 132 0 0 1 261.12 317L234.26 265.59A74 74 0 0 0 243.8 259.65Z" fill="#3C4043"/></g></g>
+<circle class="sb-hole" cx="200" cy="200" r="70"/>
+</svg>
+          <div class="sb-center" aria-hidden="true">
+            <span class="sb-center-name" data-sb-name>Macintosh HD</span>
+            <span class="sb-center-size"><span data-sb-size>372</span> ГБ</span>
+          </div>
+        </div>
+        <div class="slice-tag" aria-hidden="true">
+          <span class="slice-tag-name">Загрузки, 38 ГБ</span>
+          <span class="slice-tag-action">
+            <svg viewBox="0 0 20 20"><path d="M4 6h12M8 6V4h4v2m-6 0 .8 10h6.4L14 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            В Корзину
+          </span>
+        </div>
+      </div>
+      <figcaption id="hero-cap" class="caption"><span class="scan-state" data-scan-state>Пример диска.</span> Наведите на кольцо или нажмите на него, чтобы увидеть папку.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="section" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 class="h2" id="how-title">Три шага до свободного места</h2>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-num" aria-hidden="true">1</span>
+        <h3 class="h3">Выберите диск</h3>
+        <p>Или любую папку. Cakely быстро пройдёт по ней и посчитает размер каждой вложенной папки.</p>
+        <div class="mini mini-disks" aria-hidden="true">
+          <div class="disk is-active"><span class="disk-ico"></span><span>Macintosh HD</span><span class="disk-bar"><i style="--w:.74"></i></span></div>
+          <div class="disk"><span class="disk-ico"></span><span>Внешний диск</span><span class="disk-bar"><i style="--w:.38"></i></span></div>
+          <div class="disk"><span class="disk-ico disk-ico--folder"></span><span>Выбрать папку…</span></div>
+        </div>
+      </li>
+      <li class="step reveal">
+        <span class="step-num" aria-hidden="true">2</span>
+        <h3 class="h3">Увидьте, что занимает место</h3>
+        <p>Папки отсортированы по размеру: самые большие наверху. Один клик открывает папку.</p>
+        <div class="mini mini-list" aria-hidden="true">
+          <div class="row"><span class="dot" style="--c:#C6A0F6"></span><span class="row-name">Библиотека</span><span class="row-size">96 ГБ</span><span class="row-bar"><i style="--w:1;--c:#C6A0F6"></i></span></div>
+          <div class="row"><span class="dot" style="--c:#81C9B9"></span><span class="row-name">Фото</span><span class="row-size">72 ГБ</span><span class="row-bar"><i style="--w:.75;--c:#81C9B9"></i></span></div>
+          <div class="row"><span class="dot" style="--c:#8AB4F8"></span><span class="row-name">Программы</span><span class="row-size">64 ГБ</span><span class="row-bar"><i style="--w:.67;--c:#8AB4F8"></i></span></div>
+          <div class="row"><span class="dot" style="--c:#F2B37A"></span><span class="row-name">Загрузки</span><span class="row-size">38 ГБ</span><span class="row-bar"><i style="--w:.4;--c:#F2B37A"></i></span></div>
+          <div class="row row--more"><span class="dot" style="--c:#5F6368"></span><span class="row-name">ещё 5 папок</span><span class="row-size">9 ГБ</span></div>
+        </div>
+      </li>
+      <li class="step reveal">
+        <span class="step-num" aria-hidden="true">3</span>
+        <h3 class="h3">Удалите лишнее</h3>
+        <p>Отправьте ненужное в Корзину прямо из Cakely. Сначала приложение спросит, потом можно передумать и вернуть.</p>
+        <div class="mini mini-confirm" aria-hidden="true">
+          <p class="confirm-title">Переместить «Установщики» в&nbsp;Корзину?</p>
+          <p class="confirm-sub">17 ГБ. Файлы можно вернуть из Корзины.</p>
+          <div class="confirm-actions"><span class="pill">Отмена</span><span class="pill pill--accent">В Корзину</span></div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="section section--features" aria-labelledby="feat-title">
+  <div class="wrap feat-grid">
+    <div class="feat-intro">
+      <h2 class="h2" id="feat-title">Всё нужное, ничего лишнего</h2>
+      <p class="lead">Один экран: диски слева, список папок сверху, карта блоков снизу. Тёмная тема, крупный текст и простые слова.</p>
+    </div>
+    <ul class="feats">
+      <li class="feat reveal">
+        <svg class="feat-ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 9v7l4.5 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3 class="h3">Быстрое сканирование</h3>
+        <p>Весь диск или одна папка: Cakely пересчитает размер всего внутри.</p>
+      </li>
+      <li class="feat reveal">
+        <svg class="feat-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 9h20M6 16h14M6 23h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3 class="h3">Крупное сверху</h3>
+        <p>Папки отсортированы по размеру, а мелочь собрана в одну строку «ещё N».</p>
+      </li>
+      <li class="feat reveal">
+        <svg class="feat-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10a3 3 0 0 1 3-3h5l3 3h8a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+        <h3 class="h3">Открыть одним кликом</h3>
+        <p>Нажмите на папку в списке, блоках или круге, и Cakely покажет, что внутри.</p>
+      </li>
+      <li class="feat reveal">
+        <svg class="feat-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 10h18M12 10V7h8v3m-11 0 1.2 15h11.6L23 10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 class="h3">В Корзину, а не навсегда</h3>
+        <p>Удаление всегда с подтверждением. Файлы попадают в Корзину, и их можно вернуть.</p>
+      </li>
+      <li class="feat reveal">
+        <svg class="feat-ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7v18" stroke="currentColor" stroke-width="2.4"/></svg>
+        <h3 class="h3">Показать в Finder</h3>
+        <p>Любой файл или папку можно открыть в Finder или скопировать путь к ним.</p>
+      </li>
+      <li class="feat reveal">
+        <svg class="feat-ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="13" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="21" y="5" width="6" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="21" y="18" width="6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+        <h3 class="h3">Три вида</h3>
+        <p>Список, карта блоков и круговая диаграмма показывают одни и те же данные.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Views -->
+<section class="section" id="views" aria-labelledby="views-title">
+  <div class="wrap">
+    <div class="views-head">
+      <h2 class="h2" id="views-title">Блоки или круг</h2>
+      <p class="lead">Чем больше папка, тем больше её блок или кусок круга. Выберите вид, который удобнее читать.</p>
+    </div>
+    <div class="views" data-views>
+      <div class="seg" role="tablist" aria-label="Вид">
+        <button class="seg-btn is-active" role="tab" id="tab-blocks" aria-controls="pane-blocks" aria-selected="true" data-view="blocks">Блоки</button>
+        <button class="seg-btn" role="tab" id="tab-circle" aria-controls="pane-circle" aria-selected="false" data-view="circle" tabindex="-1">Круг</button>
+        <span class="seg-thumb" aria-hidden="true"></span>
+      </div>
+      <div class="view-stage">
+        <div class="view-pane is-active" id="pane-blocks" role="tabpanel" aria-labelledby="tab-blocks">
+          <div class="treemap" role="img" aria-label="Пример карты блоков: те же папки, площадь блока пропорциональна размеру"><div class="tm-block" style="--i:0;--c:#C6A0F6;left:0%;top:0%;width:45.16%;height:57.14%" data-name="Библиотека" data-size="96"><div class="tm-inner"><p class="tm-label"><span class="tm-name">Библиотека</span> <span class="tm-size">96 ГБ</span></p><div class="tm-kids"><span class="tm-kid" style="left:0%;top:0%;width:32.29%;height:100%;--o:0.78" title="Containers, 31 ГБ"></span><span class="tm-kid" style="left:32.29%;top:0%;width:51.04%;height:55.1%;--o:0.6" title="Application Support, 27 ГБ"></span><span class="tm-kid" style="left:32.29%;top:55.1%;width:51.04%;height:44.9%;--o:0.46" title="Caches, 22 ГБ"></span><span class="tm-kid" style="left:83.33%;top:0%;width:16.67%;height:100%;--o:0.34" title="ещё 4 папки, 16 ГБ"></span></div></div></div><div class="tm-block" style="--i:1;--c:#81C9B9;left:0%;top:57.14%;width:45.16%;height:42.86%" data-name="Фото" data-size="72"><div class="tm-inner"><p class="tm-label"><span class="tm-name">Фото</span> <span class="tm-size">72 ГБ</span></p><div class="tm-kids"><span class="tm-kid" style="left:0%;top:0%;width:91.67%;height:100%;--o:0.78" title="Медиатека, 66 ГБ"></span><span class="tm-kid" style="left:91.67%;top:0%;width:8.33%;height:100%;--o:0.6" title="ещё 2 папки, 6 ГБ"></span></div></div></div><div class="tm-block" style="--i:2;--c:#8AB4F8;left:45.16%;top:0%;width:33.43%;height:51.47%" data-name="Программы" data-size="64"><div class="tm-inner"><p class="tm-label"><span class="tm-name">Программы</span> <span class="tm-size">64 ГБ</span></p><div class="tm-kids"><span class="tm-kid" style="left:0%;top:0%;width:54.69%;height:54.29%;--o:0.78" title="Xcode, 19 ГБ"></span><span class="tm-kid" style="left:0%;top:54.29%;width:54.69%;height:45.71%;--o:0.6" title="Игры, 16 ГБ"></span><span class="tm-kid" style="left:54.69%;top:0%;width:45.31%;height:100%;--o:0.46" title="ещё 38 программ, 29 ГБ"></span></div></div></div><div class="tm-block" style="--i:3;--c:#F28B82;left:78.59%;top:0%;width:21.41%;height:51.47%" data-name="Документы" data-size="41"><div class="tm-inner"><p class="tm-label"><span class="tm-name">Документы</span> <span class="tm-size">41 ГБ</span></p><div class="tm-kids"><span class="tm-kid" style="left:0%;top:0%;width:100%;height:58.54%;--o:0.78" title="Проекты, 24 ГБ"></span><span class="tm-kid" style="left:0%;top:58.54%;width:52.94%;height:41.46%;--o:0.6" title="Сканы, 9 ГБ"></span><span class="tm-kid" style="left:52.94%;top:58.54%;width:47.06%;height:41.46%;--o:0.46" title="ещё 6 папок, 8 ГБ"></span></div></div></div><div class="tm-block" style="--i:4;--c:#F2B37A;left:45.16%;top:51.47%;width:21.05%;height:48.53%" data-name="Загрузки" data-size="38"><div class="tm-inner"><p class="tm-label"><span class="tm-name">Загрузки</span> <span class="tm-size">38 ГБ</span></p><div class="tm-kids"><span class="tm-kid" style="left:0%;top:0%;width:56.67%;height:78.95%;--o:0.78" title="Установщики, 17 ГБ"></span><span class="tm-kid" style="left:56.67%;top:0%;width:43.33%;height:78.95%;--o:0.6" title="Видео, 13 ГБ"></span><span class="tm-kid" style="left:0%;top:78.95%;width:100%;height:21.05%;--o:0.46" title="ещё 41 файл, 8 ГБ"></span></div></div></div><div class="tm-block" style="--i:5;--c:#5F6368;left:66.21%;top:51.47%;width:18.83%;height:48.53%" data-name="Система" data-size="34"><div class="tm-inner"><p class="tm-label"><span class="tm-name">Система</span> <span class="tm-size">34 ГБ</span></p><div class="tm-kids"><span class="tm-kid" style="left:0%;top:0%;width:100%;height:100%;--o:0.78" title="macOS, 34 ГБ"></span></div></div></div><div class="tm-block" style="--i:6;--c:#A8C7FA;left:85.04%;top:51.47%;width:14.96%;height:32.35%" data-name="Музыка" data-size="18"><div class="tm-inner"><p class="tm-label"><span class="tm-name">Музыка</span> <span class="tm-size">18 ГБ</span></p><div class="tm-kids"><span class="tm-kid" style="left:0%;top:0%;width:100%;height:100%;--o:0.78" title="Медиатека, 18 ГБ"></span></div></div></div><div class="tm-block" style="--i:7;--c:#3C4043;left:85.04%;top:83.82%;width:14.96%;height:16.18%" data-name="ещё 5 папок" data-size="9"><div class="tm-inner"><p class="tm-label"><span class="tm-name">ещё 5 папок</span> <span class="tm-size">9 ГБ</span></p></div></div></div>
+        </div>
+        <div class="view-pane" id="pane-circle" role="tabpanel" aria-labelledby="tab-circle">
+          <div class="view-circle sb-wrap">
+            <svg class="sunburst sunburst--view" viewBox="0 0 400 400" role="img" aria-labelledby="sb-title-2">
+<title id="sb-title-2">Пример круговой диаграммы диска Macintosh HD: 372 ГБ</title>
+<defs><mask id="sb-mask-2" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400"><circle  cx="200" cy="200" r="100" fill="none" stroke="#fff" stroke-width="210" pathLength="1" stroke-dasharray="1 2" transform="rotate(-90 200 200)"/></mask></defs>
+<g class="sb-rings" mask="url(#sb-mask-2)"><g class="sb-seg" data-name="Библиотека" data-size="96" style="--dx:-0.32;--dy:0.95;--c:#C6A0F6" tabindex="-1"><path class="sb-r1" d="M261.12 317A132 132 0 0 1 80.06 255.11L132.76 230.9A74 74 0 0 0 234.26 265.59Z" fill="#C6A0F6"/><path class="sb-r2" d="M288.9 370.18A192 192 0 0 1 191.9 391.83L194.34 333.88A134 134 0 0 0 262.04 318.77Z" fill="#C6A0F6" fill-opacity="0.78"><title>Containers, 31 ГБ</title></path><path class="sb-r2" d="M191.9 391.83A192 192 0 0 1 108.24 368.66L135.96 317.71A134 134 0 0 0 194.34 333.88Z" fill="#C6A0F6" fill-opacity="0.6"><title>Application Support, 27 ГБ</title></path><path class="sb-r2" d="M108.24 368.66A192 192 0 0 1 53.27 323.83L97.59 286.42A134 134 0 0 0 135.96 317.71Z" fill="#C6A0F6" fill-opacity="0.46"><title>Caches, 22 ГБ</title></path><path class="sb-r2" d="M53.27 323.83A192 192 0 0 1 25.53 280.16L78.24 255.95A134 134 0 0 0 97.59 286.42Z" fill="#C6A0F6" fill-opacity="0.34"><title>ещё 4 папки, 16 ГБ</title></path></g><g class="sb-seg" data-name="Фото" data-size="72" style="--dx:-0.98;--dy:-0.18;--c:#81C9B9" tabindex="-1"><path class="sb-r1" d="M80.06 255.11A132 132 0 0 1 106.66 106.66L147.67 147.67A74 74 0 0 0 132.76 230.9Z" fill="#81C9B9"/><path class="sb-r2" d="M25.53 280.16A192 192 0 0 1 51.2 78.67L96.15 115.32A134 134 0 0 0 78.24 255.95Z" fill="#81C9B9" fill-opacity="0.78"><title>Медиатека, 66 ГБ</title></path><path class="sb-r2" d="M51.2 78.67A192 192 0 0 1 64.24 64.24L105.25 105.25A134 134 0 0 0 96.15 115.32Z" fill="#81C9B9" fill-opacity="0.6"><title>ещё 2 папки, 6 ГБ</title></path></g><g class="sb-seg" data-name="Программы" data-size="64" style="--dx:-0.24;--dy:-0.97;--c:#8AB4F8" tabindex="-1"><path class="sb-r1" d="M106.66 106.66A132 132 0 0 1 238.45 73.72L221.56 129.21A74 74 0 0 0 147.67 147.67Z" fill="#8AB4F8"/><path class="sb-r2" d="M64.24 64.24A192 192 0 0 1 113.99 28.34L139.97 80.2A134 134 0 0 0 105.25 105.25Z" fill="#8AB4F8" fill-opacity="0.78"><title>Xcode, 19 ГБ</title></path><path class="sb-r2" d="M113.99 28.34A192 192 0 0 1 162.94 11.61L174.14 68.52A134 134 0 0 0 139.97 80.2Z" fill="#8AB4F8" fill-opacity="0.6"><title>Игры, 16 ГБ</title></path><path class="sb-r2" d="M162.94 11.61A192 192 0 0 1 255.93 16.33L239.03 71.81A134 134 0 0 0 174.14 68.52Z" fill="#8AB4F8" fill-opacity="0.46"><title>ещё 38 программ, 29 ГБ</title></path></g><g class="sb-seg" data-name="Документы" data-size="41" style="--dx:0.6;--dy:-0.8;--c:#F28B82" tabindex="-1"><path class="sb-r1" d="M238.45 73.72A132 132 0 0 1 310.22 127.36L261.79 159.28A74 74 0 0 0 221.56 129.21Z" fill="#F28B82"/><path class="sb-r2" d="M255.93 16.33A192 192 0 0 1 323.83 53.27L286.42 97.59A134 134 0 0 0 239.03 71.81Z" fill="#F28B82" fill-opacity="0.78"><title>Проекты, 24 ГБ</title></path><path class="sb-r2" d="M323.83 53.27A192 192 0 0 1 344.62 73.71L300.93 111.86A134 134 0 0 0 286.42 97.59Z" fill="#F28B82" fill-opacity="0.6"><title>Сканы, 9 ГБ</title></path><path class="sb-r2" d="M344.62 73.71A192 192 0 0 1 360.31 94.34L311.89 126.26A134 134 0 0 0 300.93 111.86Z" fill="#F28B82" fill-opacity="0.46"><title>ещё 6 папок, 8 ГБ</title></path></g><g class="sb-seg sb-slice" data-name="Загрузки" data-size="38" style="--dx:0.97;--dy:-0.26;--c:#F2B37A" tabindex="-1"><path class="sb-r1" d="M310.22 127.36A132 132 0 0 1 331.77 207.8L273.87 204.37A74 74 0 0 0 261.79 159.28Z" fill="#F2B37A"/><path class="sb-r2" d="M360.31 94.34A192 192 0 0 1 383.67 144.07L328.19 160.97A134 134 0 0 0 311.89 126.26Z" fill="#F2B37A" fill-opacity="0.78"><title>Установщики, 17 ГБ</title></path><path class="sb-r2" d="M383.67 144.07A192 192 0 0 1 391.45 185.42L333.61 189.82A134 134 0 0 0 328.19 160.97Z" fill="#F2B37A" fill-opacity="0.6"><title>Видео, 13 ГБ</title></path><path class="sb-r2" d="M391.45 185.42A192 192 0 0 1 391.66 211.34L333.77 207.92A134 134 0 0 0 333.61 189.82Z" fill="#F2B37A" fill-opacity="0.46"><title>ещё 41 файл, 8 ГБ</title></path></g><g class="sb-seg" data-name="Система" data-size="34" data-note="защищено macOS" style="--dx:0.94;--dy:0.34;--c:#5F6368" tabindex="-1"><path class="sb-r1" d="M331.77 207.8A132 132 0 0 1 306.4 278.13L259.65 243.8A74 74 0 0 0 273.87 204.37Z" fill="#5F6368"/><path class="sb-r2" d="M391.66 211.34A192 192 0 0 1 354.76 313.64L308.01 279.31A134 134 0 0 0 333.77 207.92Z" fill="#5F6368" fill-opacity="0.78"><title>macOS, 34 ГБ</title></path></g><g class="sb-seg" data-name="Музыка" data-size="18" style="--dx:0.71;--dy:0.71;--c:#A8C7FA" tabindex="-1"><path class="sb-r1" d="M306.4 278.13A132 132 0 0 1 278.13 306.4L243.8 259.65A74 74 0 0 0 259.65 243.8Z" fill="#A8C7FA"/><path class="sb-r2" d="M354.76 313.64A192 192 0 0 1 313.64 354.76L279.31 308.01A134 134 0 0 0 308.01 279.31Z" fill="#A8C7FA" fill-opacity="0.78"><title>Медиатека, 18 ГБ</title></path></g><g class="sb-seg" data-name="ещё 5 папок" data-size="9" style="--dx:0.53;--dy:0.85;--c:#3C4043" tabindex="-1"><path class="sb-r1" d="M278.13 306.4A132 132 0 0 1 261.12 317L234.26 265.59A74 74 0 0 0 243.8 259.65Z" fill="#3C4043"/></g></g>
+<circle class="sb-hole" cx="200" cy="200" r="70"/>
+</svg>
+            <div class="sb-center" aria-hidden="true">
+              <span class="sb-center-name" data-sb-name>Macintosh HD</span>
+              <span class="sb-center-size"><span data-sb-size>372</span> ГБ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="caption">Пример данных. Внутреннее кольцо — папки, внешнее — что лежит в них.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Honest counting -->
+<section class="section" id="honest" aria-labelledby="honest-title">
+  <div class="wrap honest-grid">
+    <div>
+      <h2 class="h2" id="honest-title">Честный подсчёт</h2>
+      <p class="lead">Cakely не считает одно и то же дважды и не прячет то, что не смог прочитать.</p>
+    </div>
+    <ul class="honest">
+      <li class="honest-row reveal">
+        <span class="badge" style="--c:#8AB4F8">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 14.5 14.5 9.5M8 11 6 13a3.5 3.5 0 0 0 5 5l2-2m-2-8 2-2a3.5 3.5 0 0 1 5 5l-2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <div><h3 class="h3">Жёсткие ссылки</h3><p>Файл с несколькими жёсткими ссылками считается один раз, а не за каждую ссылку.</p></div>
+      </li>
+      <li class="honest-row reveal">
+        <span class="badge" style="--c:#81C9B9">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-8 5.5 5.5 0 0 0-10.7 1.5A3.3 3.3 0 0 0 7 18Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </span>
+        <div><h3 class="h3">Файлы в iCloud</h3><p>Файлы, которые не скачаны на Mac, отмечены, чтобы их не путали с тем, что лежит на диске.</p></div>
+      </li>
+      <li class="honest-row reveal">
+        <span class="badge" style="--c:#C6A0F6">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </span>
+        <div><h3 class="h3">Защищённые папки macOS</h3><p>Папки, которые защищает сама macOS, отмечены отдельно.</p></div>
+      </li>
+      <li class="honest-row reveal">
+        <span class="badge" style="--c:#F2B37A">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v5m0 3v.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <div><h3 class="h3">Папки без доступа</h3><p>Если macOS не пускает в папку, она всё равно будет в списке, а рядом подсказка, как открыть доступ.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Requirements + CTA -->
+<section class="section" id="get" aria-labelledby="get-title">
+  <div class="wrap">
+    <div class="get">
+      <svg class="cake cake--big" viewBox="0 0 128 96" role="img" aria-label="Логотип Cakely: торт с вынутым куском"><g class="cake-body">
+<path d="M81.86 58.18A42 18 0 0 1 14 44L14 78A42 18 0 0 0 81.86 92.18Z"/><path d="M56 44L95.94 38.44L95.94 72.44L56 78Z"/><path d="M56 44L81.86 58.18A42 18 0 1 1 95.94 38.44Z"/><path d="M14 61A42 18 0 0 0 81.86 75.18" fill="none"/><path d="M56 61L95.94 55.44" fill="none"/>
+</g>
+<g class="cake-slice" style="--sx:0.96;--sy:0.29">
+<path d="M98 44A42 18 0 0 1 81.86 58.18L81.86 92.18A42 18 0 0 0 98 78Z"/><path d="M56 44L81.86 58.18L81.86 92.18L56 78Z"/><path d="M56 44L95.94 38.44A42 18 0 0 1 81.86 58.18Z"/><path d="M98 61A42 18 0 0 1 81.86 75.18" fill="none"/><path d="M56 61L81.86 75.18" fill="none"/>
+</g></svg>
+      <h2 class="h2" id="get-title">Cakely для вашего Mac</h2>
+      <dl class="reqs">
+        <div><dt>Система</dt><dd>macOS 14 и новее</dd></div>
+        <div><dt>Процессор</dt><dd>Apple Silicon и Intel</dd></div>
+      </dl>
+      <div class="cta-row cta-row--center">
+        <a class="btn btn--primary" href="Cakely.dmg" download>
+          <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Скачать бесплатно
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <h2 class="h2" id="faq-title">Вопросы</h2>
+    <div class="faq">
+      <details>
+        <summary>Файлы удаляются навсегда?</summary>
+        <p>Нет. Cakely перемещает файлы в Корзину и перед этим спрашивает подтверждение. Пока Корзина не очищена, всё можно вернуть.</p>
+      </details>
+      <details>
+        <summary>Почему у некоторых папок написано, что нет доступа?</summary>
+        <p>macOS закрывает часть папок от приложений. Такие папки всё равно показаны в списке, а рядом есть подсказка, как дать Cakely доступ.</p>
+      </details>
+      <details>
+        <summary>Что значит отметка у файлов iCloud?</summary>
+        <p>Так отмечены файлы, которые хранятся в iCloud и не скачаны на этот Mac.</p>
+      </details>
+      <details>
+        <summary>Почему размер на диске может быть меньше суммы файлов?</summary>
+        <p>Если один файл доступен по нескольким жёстким ссылкам, он занимает место один раз. Cakely считает его тоже один раз.</p>
+      </details>
+      <details>
+        <summary>Какой Mac нужен?</summary>
+        <p>Любой Mac с macOS 14 или новее, на Apple Silicon или Intel.</p>
+      </details>
+      <details>
+        <summary>Cakely правда бесплатный?</summary>
+        <p>Да, полностью и без рекламы. Если Cakely вам помог, можно поддержать автора донатом — это добровольно.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Support -->
+<section class="section section--support" id="support" aria-labelledby="support-title">
+  <div class="wrap">
+    <div class="support">
+      <h2 class="h2" id="support-title">Поддержка</h2>
+      <p class="lead">Здесь появится форма, через которую можно задать вопрос или сообщить об ошибке.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Shown after the download starts. The link target is set in js/main.js (DONATE_URL). -->
+<dialog class="donate" id="donate" aria-labelledby="donate-title">
+  <form method="dialog" class="donate-card">
+    <svg class="cake cake--donate" viewBox="0 0 128 96" aria-hidden="true"><g class="cake-body">
+<path d="M81.86 58.18A42 18 0 0 1 14 44L14 78A42 18 0 0 0 81.86 92.18Z"/><path d="M56 44L95.94 38.44L95.94 72.44L56 78Z"/><path d="M56 44L81.86 58.18A42 18 0 1 1 95.94 38.44Z"/><path d="M14 61A42 18 0 0 0 81.86 75.18" fill="none"/><path d="M56 61L95.94 55.44" fill="none"/>
+</g>
+<g class="cake-slice" style="--sx:0.96;--sy:0.29">
+<path d="M98 44A42 18 0 0 1 81.86 58.18L81.86 92.18A42 18 0 0 0 98 78Z"/><path d="M56 44L81.86 58.18L81.86 92.18L56 78Z"/><path d="M56 44L95.94 38.44A42 18 0 0 1 81.86 58.18Z"/><path d="M98 61A42 18 0 0 1 81.86 75.18" fill="none"/><path d="M56 61L81.86 75.18" fill="none"/>
+</g></svg>
+    <h2 class="donate-title" id="donate-title">Загрузка началась</h2>
+    <p class="donate-text">Cakely бесплатный и останется таким. Если он помог освободить место, поддержите разработку — даже небольшой донат очень помогает.</p>
+    <div class="cta-row cta-row--center">
+      <a class="btn btn--primary" id="donate-link" href="#" target="_blank" rel="noopener">Поддержать Cakely</a>
+      <button class="btn btn--ghost" value="close">Не сейчас</button>
+    </div>
+  </form>
+</dialog>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#top" aria-label="Cakely, наверх">
+      <svg class="cake cake--nav" viewBox="0 0 128 96" aria-hidden="true"><g class="cake-body">
+<path d="M81.86 58.18A42 18 0 0 1 14 44L14 78A42 18 0 0 0 81.86 92.18Z"/><path d="M56 44L95.94 38.44L95.94 72.44L56 78Z"/><path d="M56 44L81.86 58.18A42 18 0 1 1 95.94 38.44Z"/><path d="M14 61A42 18 0 0 0 81.86 75.18" fill="none"/><path d="M56 61L95.94 55.44" fill="none"/>
+</g>
+<g class="cake-slice" style="--sx:0.96;--sy:0.29">
+<path d="M98 44A42 18 0 0 1 81.86 58.18L81.86 92.18A42 18 0 0 0 98 78Z"/><path d="M56 44L81.86 58.18L81.86 92.18L56 78Z"/><path d="M56 44L95.94 38.44A42 18 0 0 1 81.86 58.18Z"/><path d="M98 61A42 18 0 0 1 81.86 75.18" fill="none"/><path d="M56 61L81.86 75.18" fill="none"/>
+</g></svg>
+      <span class="brand-name">Cakely</span>
+    </a>
+    <nav class="footer-links" aria-label="Ссылки внизу">
+      <a href="#how">Как это работает</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#support">Поддержка</a>
+    </nav>
+    <p class="footer-note">Mac, macOS, Finder и iCloud — товарные знаки Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

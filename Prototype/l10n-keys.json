@@ -1,0 +1,1023 @@
+[
+ {
+  "key": "%@ free",
+  "en": "%@ free",
+  "ru": "Свободно %@",
+  "plural": false,
+  "comment": "Header under disk name: free space, e.g. “120 GB free”"
+ },
+ {
+  "key": "%@ in “%@”",
+  "en": "%@ in “%@”",
+  "ru": "%@ в папке «%@»",
+  "plural": false,
+  "comment": "Tooltip for the merged “N more” block: size in folder name"
+ },
+ {
+  "key": "%@ of %@ used",
+  "en": "%@ of %@ used",
+  "ru": "Занято %@ из %@",
+  "plural": false,
+  "comment": "Header: used space of disk capacity"
+ },
+ {
+  "key": "%@ of “%@”",
+  "en": "%@ of “%@”",
+  "ru": "%@ папки «%@»",
+  "plural": false,
+  "comment": "Share of parent folder, e.g. “12% of “Documents””"
+ },
+ {
+  "key": "%@, %@. %@ free of %@",
+  "en": "%@, %@. %@ free of %@",
+  "ru": "%@, %@. Свободно %@ из %@",
+  "plural": false,
+  "comment": "Sidebar disk tooltip: kind of disk, file system, free space of total"
+ },
+ {
+  "key": "%@: %lld files, %lld folders",
+  "en": {
+   "format": "%1$@: %2$#@files@, %3$#@folders@",
+   "files": {
+    "one": "%arg file",
+    "other": "%arg files"
+   },
+   "folders": {
+    "one": "%arg folder",
+    "other": "%arg folders"
+   }
+  },
+  "ru": {
+   "format": "%1$@: %2$#@files@, %3$#@folders@",
+   "files": {
+    "one": "%arg файл",
+    "few": "%arg файла",
+    "many": "%arg файлов",
+    "other": "%arg файла"
+   },
+   "folders": {
+    "one": "%arg папка",
+    "few": "%arg папки",
+    "many": "%arg папок",
+    "other": "%arg папки"
+   }
+  },
+  "plural": true,
+  "comment": "Status bar: folder size: number of files, number of subfolders. %#@name@ is replaced by the matching plural form; %arg is the number."
+ },
+ {
+  "key": "%lld more",
+  "en": "%lld more",
+  "ru": "ещё %lld",
+  "plural": false,
+  "comment": "Label for a merged block/slice of small items, e.g. “24 more”"
+ },
+ {
+  "key": "%lld more small items",
+  "en": {
+   "one": "%lld more small item",
+   "other": "%lld more small items"
+  },
+  "ru": {
+   "one": "Ещё %lld мелкий объект",
+   "few": "Ещё %lld мелких объекта",
+   "many": "Ещё %lld мелких объектов",
+   "other": "Ещё %lld мелких объекта"
+  },
+  "plural": true,
+  "comment": "Tooltip title of the merged block of small items"
+ },
+ {
+  "key": "Accent Color",
+  "en": "Accent Color",
+  "ru": "Цвет акцента",
+  "plural": false,
+  "comment": "Settings → Theme"
+ },
+ {
+  "key": "Another %@ is used by the system, Time Machine snapshots, and folders Cakely can’t open",
+  "en": "Another %@ is used by the system, Time Machine snapshots, and folders Cakely can’t open",
+  "ru": "Ещё %@ занимают система, снимки Time Machine и закрытые папки",
+  "plural": false,
+  "comment": "Note under the header after a disk scan"
+ },
+ {
+  "key": "Another link to a file that’s already counted — it doesn’t take up extra space.",
+  "en": "Another link to a file that’s already counted — it doesn’t take up extra space.",
+  "ru": "Ещё одна ссылка на уже посчитанный файл — место не занимает повторно.",
+  "plural": false,
+  "comment": "Tooltip on a hard-link badge"
+ },
+ {
+  "key": "App",
+  "en": "App",
+  "ru": "Приложение",
+  "plural": false,
+  "comment": "File type, singular"
+ },
+ {
+  "key": "Appearance",
+  "en": "Appearance",
+  "ru": "Оформление",
+  "plural": false,
+  "comment": "Settings → Theme: light/dark picker"
+ },
+ {
+  "key": "Apple couldn’t confirm that this copy was purchased. Install Cakely from the Mac App Store —\nif you already bought it, you can download it for free from the Purchased tab.",
+  "en": "Apple couldn’t confirm that this copy was purchased. Install Cakely from the Mac App Store —\nif you already bought it, you can download it for free from the Purchased tab.",
+  "ru": "Apple не подтвердила покупку этой копии. Установите Cakely из Mac App Store —\nесли вы уже купили приложение, загрузка бесплатна во вкладке «Покупки».",
+  "plural": false,
+  "comment": "Copy-protection screen; “Purchased” is the Mac App Store tab name"
+ },
+ {
+  "key": "Apps",
+  "en": "Apps",
+  "ru": "Приложения",
+  "plural": false,
+  "comment": "File category, plural"
+ },
+ {
+  "key": "Archive",
+  "en": "Archive",
+  "ru": "Архив",
+  "plural": false,
+  "comment": "File type, singular"
+ },
+ {
+  "key": "Archives & Disk Images",
+  "en": "Archives & Disk Images",
+  "ru": "Архивы и образы",
+  "plural": false,
+  "comment": "File category, plural"
+ },
+ {
+  "key": "Audio",
+  "en": "Audio",
+  "ru": "Аудио",
+  "plural": false,
+  "comment": "File category / file type"
+ },
+ {
+  "key": "Back to “%@”",
+  "en": "Back to “%@”",
+  "ru": "Назад, в «%@»",
+  "plural": false,
+  "comment": "First row of the list: go to the parent folder (folder name)"
+ },
+ {
+  "key": "Blocks",
+  "en": "Blocks",
+  "ru": "Блоки",
+  "plural": false,
+  "comment": "Chart style switch: treemap"
+ },
+ {
+  "key": "Built-in disk",
+  "en": "Built-in disk",
+  "ru": "Встроенный диск",
+  "plural": false,
+  "comment": "Kind of disk"
+ },
+ {
+  "key": "Cakely",
+  "en": "Cakely",
+  "ru": "Cakely",
+  "plural": false,
+  "comment": "App name, do not translate"
+ },
+ {
+  "key": "Cakely Language",
+  "en": "Cakely Language",
+  "ru": "Язык Cakely",
+  "plural": false,
+  "comment": "Settings → Language picker"
+ },
+ {
+  "key": "Cakely measures every folder and shows you the biggest items.\nmacOS will ask you to confirm access — you only need to do this once.",
+  "en": "Cakely measures every folder and shows you the biggest items.\nmacOS will ask you to confirm access — you only need to do this once.",
+  "ru": "Cakely посчитает размер каждой папки и покажет самое крупное.\nmacOS попросит подтвердить доступ — это нужно один раз.",
+  "plural": false,
+  "comment": "Empty state before the first scan"
+ },
+ {
+  "key": "Cakely remembers the last scan of each disk and folder, so you don’t have to scan again after a restart. Everything stays on this Mac.",
+  "en": "Cakely remembers the last scan of each disk and folder, so you don’t have to scan again after a restart. Everything stays on this Mac.",
+  "ru": "Cakely запоминает последнее сканирование каждого диска и папки, чтобы не сканировать заново после перезапуска. Всё хранится только на этом Mac.",
+  "plural": false,
+  "comment": "Settings → Data"
+ },
+ {
+  "key": "Cakely Support",
+  "en": "Cakely Support",
+  "ru": "Поддержка Cakely",
+  "plural": false,
+  "comment": "Help menu item"
+ },
+ {
+  "key": "Cancel",
+  "en": "Cancel",
+  "ru": "Отменить",
+  "plural": false,
+  "comment": "Button in the Move to Trash dialog"
+ },
+ {
+  "key": "Check Again",
+  "en": "Check Again",
+  "ru": "Проверить ещё раз",
+  "plural": false,
+  "comment": "Button on the copy-protection screen"
+ },
+ {
+  "key": "Checked %lld files · %@",
+  "en": {
+   "format": "Checked %1$#@files@ · %2$@",
+   "files": {
+    "one": "%arg file",
+    "other": "%arg files"
+   }
+  },
+  "ru": {
+   "format": "Проверено %1$#@files@ · %2$@",
+   "files": {
+    "one": "%arg файл",
+    "few": "%arg файла",
+    "many": "%arg файлов",
+    "other": "%arg файла"
+   }
+  },
+  "plural": true,
+  "comment": "Scan progress: files checked · bytes. %#@name@ is replaced by the matching plural form; %arg is the number."
+ },
+ {
+  "key": "Choose a folder to scan.",
+  "en": "Choose a folder to scan.",
+  "ru": "Выберите папку, которую нужно просканировать.",
+  "plural": false,
+  "comment": "Message in the folder picker"
+ },
+ {
+  "key": "Choose Folder…",
+  "en": "Choose Folder…",
+  "ru": "Выбрать папку…",
+  "plural": false,
+  "comment": "Sidebar row: add a folder to scan"
+ },
+ {
+  "key": "Choose how to color the blocks below",
+  "en": "Choose how to color the blocks below",
+  "ru": "Как раскрасить блоки внизу",
+  "plural": false,
+  "comment": "Tooltip on the color mode menu"
+ },
+ {
+  "key": "Click to go back",
+  "en": "Click to go back",
+  "ru": "нажмите, чтобы выйти",
+  "plural": false,
+  "comment": "Center of the pie chart when zoomed in"
+ },
+ {
+  "key": "Click to open",
+  "en": "Click to open",
+  "ru": "Нажмите, чтобы открыть",
+  "plural": false,
+  "comment": "Tooltip on a folder"
+ },
+ {
+  "key": "Click to open the folder",
+  "en": "Click to open the folder",
+  "ru": "Нажмите, чтобы открыть папку",
+  "plural": false,
+  "comment": "Tooltip on the merged “N more” block"
+ },
+ {
+  "key": "Collapse",
+  "en": "Collapse",
+  "ru": "Свернуть",
+  "plural": false,
+  "comment": "Tooltip on the disclosure arrow of an expanded folder"
+ },
+ {
+  "key": "Color Blocks",
+  "en": "Color Blocks",
+  "ru": "Раскрасить блоки",
+  "plural": false,
+  "comment": "Title of the color mode picker"
+ },
+ {
+  "key": "Color by age",
+  "en": "Color by age",
+  "ru": "Цвет по давности изменения",
+  "plural": false,
+  "comment": "Color mode: by last modified date"
+ },
+ {
+  "key": "Color by file type",
+  "en": "Color by file type",
+  "ru": "Цвет по типу файла",
+  "plural": false,
+  "comment": "Color mode"
+ },
+ {
+  "key": "Color by folder",
+  "en": "Color by folder",
+  "ru": "Цвет по папкам",
+  "plural": false,
+  "comment": "Color mode"
+ },
+ {
+  "key": "Color by size",
+  "en": "Color by size",
+  "ru": "Цвет по размеру",
+  "plural": false,
+  "comment": "Color mode"
+ },
+ {
+  "key": "Copy Path",
+  "en": "Copy Path",
+  "ru": "Скопировать путь",
+  "plural": false,
+  "comment": "Context menu"
+ },
+ {
+  "key": "Couldn’t move %@. You may not have permission, or the file is in use.",
+  "en": "Couldn’t move %@. You may not have permission, or the file is in use.",
+  "ru": "Не получилось переместить: %@. Нет прав или файл занят.",
+  "plural": false,
+  "comment": "Toast; %@ is a list of up to 3 file names"
+ },
+ {
+  "key": "Couldn’t open %lld folders — the total is incomplete",
+  "en": {
+   "one": "Couldn’t open %lld folder — the total is incomplete",
+   "other": "Couldn’t open %lld folders — the total is incomplete"
+  },
+  "ru": {
+   "one": "Не удалось открыть %lld папку — итог неполный",
+   "few": "Не удалось открыть %lld папки — итог неполный",
+   "many": "Не удалось открыть %lld папок — итог неполный",
+   "other": "Не удалось открыть %lld папки — итог неполный"
+  },
+  "plural": true,
+  "comment": "Note after a scan: folders without read access"
+ },
+ {
+  "key": "Dark",
+  "en": "Dark",
+  "ru": "Тёмное",
+  "plural": false,
+  "comment": "Settings → Theme → Appearance (Russian: neuter, agrees with “Оформление”)"
+ },
+ {
+  "key": "Data",
+  "en": "Data",
+  "ru": "Данные",
+  "plural": false,
+  "comment": "Settings tab"
+ },
+ {
+  "key": "Delete Saved Scans",
+  "en": "Delete Saved Scans",
+  "ru": "Удалить сохранённые сканирования",
+  "plural": false,
+  "comment": "Settings → Data, button"
+ },
+ {
+  "key": "Development",
+  "en": "Development",
+  "ru": "Разработка",
+  "plural": false,
+  "comment": "File category: source code and developer files"
+ },
+ {
+  "key": "Development file",
+  "en": "Development file",
+  "ru": "Файл разработки",
+  "plural": false,
+  "comment": "File type, singular"
+ },
+ {
+  "key": "Disks",
+  "en": "Disks",
+  "ru": "Диски",
+  "plural": false,
+  "comment": "Sidebar section"
+ },
+ {
+  "key": "Document",
+  "en": "Document",
+  "ru": "Документ",
+  "plural": false,
+  "comment": "File type, singular"
+ },
+ {
+  "key": "Documents",
+  "en": "Documents",
+  "ru": "Документы",
+  "plural": false,
+  "comment": "File category, plural"
+ },
+ {
+  "key": "Drag to change the list height",
+  "en": "Drag to change the list height",
+  "ru": "Потяните, чтобы изменить высоту списка",
+  "plural": false,
+  "comment": "Tooltip on the resize handle"
+ },
+ {
+  "key": "External disk",
+  "en": "External disk",
+  "ru": "Внешний диск",
+  "plural": false,
+  "comment": "Kind of disk"
+ },
+ {
+  "key": "File",
+  "en": "File",
+  "ru": "Файл",
+  "plural": false,
+  "comment": "File type, singular (unknown type)"
+ },
+ {
+  "key": "Files",
+  "en": "Files",
+  "ru": "Файлов",
+  "plural": false,
+  "comment": "Column header: number of files in a folder"
+ },
+ {
+  "key": "Folder",
+  "en": "Folder",
+  "ru": "Папка",
+  "plural": false,
+  "comment": "Item type"
+ },
+ {
+  "key": "Folders",
+  "en": "Folders",
+  "ru": "Папки",
+  "plural": false,
+  "comment": "Sidebar section"
+ },
+ {
+  "key": "Go here",
+  "en": "Go here",
+  "ru": "Перейти сюда",
+  "plural": false,
+  "comment": "Tooltip on a path bar item"
+ },
+ {
+  "key": "Go Up One Level",
+  "en": "Go Up One Level",
+  "ru": "Перейти на уровень выше",
+  "plural": false,
+  "comment": "File menu item"
+ },
+ {
+  "key": "How to Allow Access",
+  "en": "How to Allow Access",
+  "ru": "Как дать доступ",
+  "plural": false,
+  "comment": "Link button next to the “Couldn’t open folders” note"
+ },
+ {
+  "key": "Image",
+  "en": "Image",
+  "ru": "Изображение",
+  "plural": false,
+  "comment": "File type, singular"
+ },
+ {
+  "key": "Images",
+  "en": "Images",
+  "ru": "Изображения",
+  "plural": false,
+  "comment": "File category, plural"
+ },
+ {
+  "key": "In “%@”",
+  "en": "In “%@”",
+  "ru": "В папке «%@»",
+  "plural": false,
+  "comment": "Status bar: current folder name"
+ },
+ {
+  "key": "Language",
+  "en": "Language",
+  "ru": "Язык",
+  "plural": false,
+  "comment": "Settings tab"
+ },
+ {
+  "key": "Light",
+  "en": "Light",
+  "ru": "Светлое",
+  "plural": false,
+  "comment": "Settings → Theme → Appearance (Russian: neuter, agrees with “Оформление”)"
+ },
+ {
+  "key": "Link to another file",
+  "en": "Link to another file",
+  "ru": "Ссылка на другой файл",
+  "plural": false,
+  "comment": "Item type: symbolic link"
+ },
+ {
+  "key": "Match System",
+  "en": "Match System",
+  "ru": "Как в системе",
+  "plural": false,
+  "comment": "Theme or language option: follow macOS setting"
+ },
+ {
+  "key": "Measuring folders…",
+  "en": "Measuring folders…",
+  "ru": "Считаю размеры папок…",
+  "plural": false,
+  "comment": "Shown during the first scan"
+ },
+ {
+  "key": "menu.theme.dark",
+  "en": "Dark",
+  "ru": "Тёмная",
+  "plural": false,
+  "comment": "View menu → Theme (Russian: feminine, agrees with “Тема”)"
+ },
+ {
+  "key": "menu.theme.light",
+  "en": "Light",
+  "ru": "Светлая",
+  "plural": false,
+  "comment": "View menu → Theme (Russian: feminine, agrees with “Тема”)"
+ },
+ {
+  "key": "Modified",
+  "en": "Modified",
+  "ru": "Изменено",
+  "plural": false,
+  "comment": "Column header: date modified"
+ },
+ {
+  "key": "Move %lld items to Trash?",
+  "en": {
+   "one": "Move %lld item to Trash?",
+   "other": "Move %lld items to Trash?"
+  },
+  "ru": {
+   "one": "Переместить в Корзину %lld объект?",
+   "few": "Переместить в Корзину %lld объекта?",
+   "many": "Переместить в Корзину %lld объектов?",
+   "other": "Переместить в Корзину %lld объекта?"
+  },
+  "plural": true,
+  "comment": "Dialog title when several items are selected"
+ },
+ {
+  "key": "Move to Trash",
+  "en": "Move to Trash",
+  "ru": "Переместить в Корзину",
+  "plural": false,
+  "comment": "Confirm button in the Move to Trash dialog"
+ },
+ {
+  "key": "Move to Trash…",
+  "en": "Move to Trash…",
+  "ru": "Переместить в Корзину…",
+  "plural": false,
+  "comment": "Context menu / row button"
+ },
+ {
+  "key": "Move “%@” to Trash?",
+  "en": "Move “%@” to Trash?",
+  "ru": "Переместить «%@» в Корзину?",
+  "plural": false,
+  "comment": "Dialog title; %@ is a file name"
+ },
+ {
+  "key": "Moved %lld items to Trash. Up to %@ will be freed.",
+  "en": {
+   "format": "Moved %1$#@items@ to Trash. Up to %2$@ will be freed.",
+   "items": {
+    "one": "%arg item",
+    "other": "%arg items"
+   }
+  },
+  "ru": {
+   "format": "В Корзину: %1$#@items@, освободится до %2$@",
+   "items": {
+    "one": "%arg объект",
+    "few": "%arg объекта",
+    "many": "%arg объектов",
+    "other": "%arg объекта"
+   }
+  },
+  "plural": true,
+  "comment": "Toast after moving items to Trash. %#@name@ is replaced by the matching plural form; %arg is the number."
+ },
+ {
+  "key": "Name",
+  "en": "Name",
+  "ru": "Название",
+  "plural": false,
+  "comment": "Column header"
+ },
+ {
+  "key": "Network volume",
+  "en": "Network volume",
+  "ru": "Сетевой том",
+  "plural": false,
+  "comment": "Kind of disk"
+ },
+ {
+  "key": "No access: this folder’s size wasn’t counted.",
+  "en": "No access: this folder’s size wasn’t counted.",
+  "ru": "Нет доступа: размер этой папки не посчитан.",
+  "plural": false,
+  "comment": "Tooltip on a no-access badge"
+ },
+ {
+  "key": "Open",
+  "en": "Open",
+  "ru": "Открыть",
+  "plural": false,
+  "comment": "Context menu: open a file"
+ },
+ {
+  "key": "Open Folder",
+  "en": "Open Folder",
+  "ru": "Открыть папку",
+  "plural": false,
+  "comment": "Context menu"
+ },
+ {
+  "key": "Open the support page in your browser",
+  "en": "Open the support page in your browser",
+  "ru": "Открыть страницу поддержки в браузере",
+  "plural": false,
+  "comment": "Tooltip on the sidebar Support row"
+ },
+ {
+  "key": "Opening your last scan…",
+  "en": "Opening your last scan…",
+  "ru": "Открываю прошлое сканирование…",
+  "plural": false,
+  "comment": "Loading a saved scan"
+ },
+ {
+  "key": "Other",
+  "en": "Other",
+  "ru": "Другое",
+  "plural": false,
+  "comment": "File category"
+ },
+ {
+  "key": "Package (.%@)",
+  "en": "Package (.%@)",
+  "ru": "Пакет (.%@)",
+  "plural": false,
+  "comment": "Item type; %@ is a file extension"
+ },
+ {
+  "key": "Path copied",
+  "en": "Path copied",
+  "ru": "Путь скопирован",
+  "plural": false,
+  "comment": "Toast"
+ },
+ {
+  "key": "Pie",
+  "en": "Pie",
+  "ru": "Круг",
+  "plural": false,
+  "comment": "Chart style switch: pie (sunburst) chart"
+ },
+ {
+  "key": "Protected by macOS. Can’t be changed.",
+  "en": "Protected by macOS. Can’t be changed.",
+  "ru": "Защищено macOS. Изменить нельзя.",
+  "plural": false,
+  "comment": "Tooltip on a lock badge"
+ },
+ {
+  "key": "Restart",
+  "en": "Restart",
+  "ru": "Перезапустить",
+  "plural": false,
+  "comment": "Settings → Language: relaunch the app"
+ },
+ {
+  "key": "Saved Scans",
+  "en": "Saved Scans",
+  "ru": "Сохранённые сканирования",
+  "plural": false,
+  "comment": "Settings → Data: label with total size"
+ },
+ {
+  "key": "Scan",
+  "en": "Scan",
+  "ru": "Сканировать",
+  "plural": false,
+  "comment": "Menu item and folder picker button"
+ },
+ {
+  "key": "Scan Again",
+  "en": "Scan Again",
+  "ru": "Сканировать заново",
+  "plural": false,
+  "comment": "Header button"
+ },
+ {
+  "key": "Scan Another Folder…",
+  "en": "Scan Another Folder…",
+  "ru": "Сканировать другую папку…",
+  "plural": false,
+  "comment": "File menu item"
+ },
+ {
+  "key": "Scan stopped — showing only what was checked",
+  "en": "Scan stopped — showing only what was checked",
+  "ru": "Сканирование остановлено — показана только проверенная часть",
+  "plural": false,
+  "comment": "Note after a cancelled scan"
+ },
+ {
+  "key": "Scan “%@”",
+  "en": "Scan “%@”",
+  "ru": "Сканировать «%@»",
+  "plural": false,
+  "comment": "Button; %@ is a disk or folder name"
+ },
+ {
+  "key": "Scanned %@ in %@",
+  "en": "Scanned %@ in %@",
+  "ru": "Сканировано %@ за %@",
+  "plural": false,
+  "comment": "Status bar: relative date (“yesterday”) and duration (“2 min, 5 sec”)"
+ },
+ {
+  "key": "Scanning…",
+  "en": "Scanning…",
+  "ru": "Сканирую…",
+  "plural": false,
+  "comment": "Header during a scan"
+ },
+ {
+  "key": "Scanning… %@",
+  "en": "Scanning… %@",
+  "ru": "Сканирую… %@",
+  "plural": false,
+  "comment": "Header during a scan; %@ is a percentage"
+ },
+ {
+  "key": "See what’s taking up space",
+  "en": "See what’s taking up space",
+  "ru": "Узнайте, что занимает место",
+  "plural": false,
+  "comment": "Empty state title"
+ },
+ {
+  "key": "Show as a pie chart",
+  "en": "Show as a pie chart",
+  "ru": "Показать кругом",
+  "plural": false,
+  "comment": "Tooltip on the chart style switch"
+ },
+ {
+  "key": "Show as blocks",
+  "en": "Show as blocks",
+  "ru": "Показать блоками",
+  "plural": false,
+  "comment": "Tooltip on the chart style switch"
+ },
+ {
+  "key": "Show contents here",
+  "en": "Show contents here",
+  "ru": "Показать содержимое здесь",
+  "plural": false,
+  "comment": "Tooltip on the disclosure arrow of a folder"
+ },
+ {
+  "key": "Show in Finder",
+  "en": "Show in Finder",
+  "ru": "Показать в Finder",
+  "plural": false,
+  "comment": "Context menu / row button"
+ },
+ {
+  "key": "Size",
+  "en": "Size",
+  "ru": "Размер",
+  "plural": false,
+  "comment": "Column header"
+ },
+ {
+  "key": "Sort by this column",
+  "en": "Sort by this column",
+  "ru": "Сортировать по этой колонке",
+  "plural": false,
+  "comment": "Tooltip on a column header"
+ },
+ {
+  "key": "Stop",
+  "en": "Stop",
+  "ru": "Остановить",
+  "plural": false,
+  "comment": "Button: stop the scan"
+ },
+ {
+  "key": "Support",
+  "en": "Support",
+  "ru": "Поддержка",
+  "plural": false,
+  "comment": "Sidebar row and button"
+ },
+ {
+  "key": "System",
+  "en": "System",
+  "ru": "Системные",
+  "plural": false,
+  "comment": "File category: system files"
+ },
+ {
+  "key": "System disk",
+  "en": "System disk",
+  "ru": "Системный диск",
+  "plural": false,
+  "comment": "Kind of disk"
+ },
+ {
+  "key": "System file",
+  "en": "System file",
+  "ru": "Системный файл",
+  "plural": false,
+  "comment": "File type, singular"
+ },
+ {
+  "key": "System Settings → Privacy & Security → Full Disk Access → turn on Cakely",
+  "en": "System Settings → Privacy & Security → Full Disk Access → turn on Cakely",
+  "ru": "Системные настройки → Конфиденциальность → Полный доступ к диску → включите Cakely",
+  "plural": false,
+  "comment": "Tooltip; use the exact macOS setting names in your language"
+ },
+ {
+  "key": "The language will change after a restart.",
+  "en": "The language will change after a restart.",
+  "ru": "Язык сменится после перезапуска.",
+  "plural": false,
+  "comment": "Settings → Language"
+ },
+ {
+  "key": "Theme",
+  "en": "Theme",
+  "ru": "Тема",
+  "plural": false,
+  "comment": "Settings tab and View menu picker"
+ },
+ {
+  "key": "They’re in the list above",
+  "en": "They’re in the list above",
+  "ru": "Они есть в списке выше",
+  "plural": false,
+  "comment": "Tooltip on the merged “N more” block at the top level"
+ },
+ {
+  "key": "This copy of Cakely isn’t from the Mac App Store",
+  "en": "This copy of Cakely isn’t from the Mac App Store",
+  "ru": "Эта копия Cakely не из Mac App Store",
+  "plural": false,
+  "comment": "Copy-protection screen title"
+ },
+ {
+  "key": "This file is in iCloud and isn’t downloaded to this Mac.",
+  "en": "This file is in iCloud and isn’t downloaded to this Mac.",
+  "ru": "Файл в iCloud, на этом Mac не загружен.",
+  "plural": false,
+  "comment": "Tooltip on an iCloud badge"
+ },
+ {
+  "key": "This folder is empty",
+  "en": "This folder is empty",
+  "ru": "Папка пуста",
+  "plural": false,
+  "comment": "Empty list"
+ },
+ {
+  "key": "This is protected by macOS and can’t be deleted",
+  "en": "This is protected by macOS and can’t be deleted",
+  "ru": "Это защищено macOS, удалить нельзя",
+  "plural": false,
+  "comment": "Toast"
+ },
+ {
+  "key": "This part of the used space doesn’t belong to files Cakely can see.",
+  "en": "This part of the used space doesn’t belong to files Cakely can see.",
+  "ru": "Эта часть занятого места не принадлежит файлам, которые Cakely может увидеть.",
+  "plural": false,
+  "comment": "Tooltip"
+ },
+ {
+  "key": "To confirm access, select “%@” and click Scan. macOS will let Cakely read only what you select.",
+  "en": "To confirm access, select “%@” and click Scan. macOS will let Cakely read only what you select.",
+  "ru": "Подтвердите доступ: выберите «%@» и нажмите «Сканировать». macOS разрешит Cakely читать только то, что вы выберете.",
+  "plural": false,
+  "comment": "Folder picker message; “Scan” must match the picker button"
+ },
+ {
+  "key": "Total %@ · %@",
+  "en": "Total %@ · %@",
+  "ru": "Всего %@ · %@",
+  "plural": false,
+  "comment": "Header for a folder: total size · full path"
+ },
+ {
+  "key": "Up one level (←)",
+  "en": "Up one level (←)",
+  "ru": "На уровень выше (←)",
+  "plural": false,
+  "comment": "Tooltip"
+ },
+ {
+  "key": "Up to %@ will be freed when you empty the Trash. Until then, you can put everything back.",
+  "en": "Up to %@ will be freed when you empty the Trash. Until then, you can put everything back.",
+  "ru": "Освободится до %@ после очистки Корзины. Пока Корзина не очищена, всё можно вернуть.",
+  "plural": false,
+  "comment": "Move to Trash dialog message"
+ },
+ {
+  "key": "USB drive or memory card",
+  "en": "USB drive or memory card",
+  "ru": "Флешка или карта памяти",
+  "plural": false,
+  "comment": "Kind of disk: removable"
+ },
+ {
+  "key": "Video",
+  "en": "Video",
+  "ru": "Видео",
+  "plural": false,
+  "comment": "File category / file type"
+ },
+ {
+  "key": "You’re here",
+  "en": "You’re here",
+  "ru": "Вы сейчас здесь",
+  "plural": false,
+  "comment": "Tooltip on the current path bar item"
+ },
+ {
+  "key": "— %@, %@ of “%@”",
+  "en": "— %@, %@ of “%@”",
+  "ru": "— %@, это %@ папки «%@»",
+  "plural": false,
+  "comment": "Status bar for the selected item: size, share of parent folder"
+ },
+ {
+  "key": "…and %lld more",
+  "en": "…and %lld more",
+  "ru": "…и ещё %lld",
+  "plural": false,
+  "comment": "End of the file list in the Move to Trash dialog"
+ },
+ {
+  "key": "Blue",
+  "en": "Blue",
+  "ru": "Синий",
+  "plural": false,
+  "comment": "Accent colour name in Settings → Theme"
+ },
+ {
+  "key": "Teal",
+  "en": "Teal",
+  "ru": "Бирюзовый",
+  "plural": false,
+  "comment": "Accent colour name in Settings → Theme"
+ },
+ {
+  "key": "Green",
+  "en": "Green",
+  "ru": "Зелёный",
+  "plural": false,
+  "comment": "Accent colour name in Settings → Theme"
+ },
+ {
+  "key": "Orange",
+  "en": "Orange",
+  "ru": "Оранжевый",
+  "plural": false,
+  "comment": "Accent colour name in Settings → Theme"
+ },
+ {
+  "key": "Pink",
+  "en": "Pink",
+  "ru": "Розовый",
+  "plural": false,
+  "comment": "Accent colour name in Settings → Theme"
+ },
+ {
+  "key": "Purple",
+  "en": "Purple",
+  "ru": "Фиолетовый",
+  "plural": false,
+  "comment": "Accent colour name in Settings → Theme"
+ }
+]

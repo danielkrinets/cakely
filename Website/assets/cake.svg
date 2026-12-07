@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96"><style>path{fill:#FBF8F1;stroke:#2A2A2A;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}path[fill=none]{fill:none}.cake-slice{transform:translate(12px,8px)}</style><g class="cake-body">
+<path d="M81.86 58.18A42 18 0 0 1 14 44L14 78A42 18 0 0 0 81.86 92.18Z"/><path d="M56 44L95.94 38.44L95.94 72.44L56 78Z"/><path d="M56 44L81.86 58.18A42 18 0 1 1 95.94 38.44Z"/><path d="M14 61A42 18 0 0 0 81.86 75.18" fill="none"/><path d="M56 61L95.94 55.44" fill="none"/>
+</g>
+<g class="cake-slice" style="--sx:0.96;--sy:0.29">
+<path d="M98 44A42 18 0 0 1 81.86 58.18L81.86 92.18A42 18 0 0 0 98 78Z"/><path d="M56 44L81.86 58.18L81.86 92.18L56 78Z"/><path d="M56 44L95.94 38.44A42 18 0 0 1 81.86 58.18Z"/><path d="M98 61A42 18 0 0 1 81.86 75.18" fill="none"/><path d="M56 61L81.86 75.18" fill="none"/>
+</g></svg>

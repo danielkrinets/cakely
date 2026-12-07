@@ -1,0 +1,23 @@
+# Xcode / build output
+Prototype/build/
+Prototype/build-*/
+Prototype/*.xcodeproj/xcuserdata/
+Prototype/*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Generated project (recreate with `xcodegen generate`)
+Prototype/CakelyPrototype.xcodeproj/
+
+# Release artifacts
+*.dmg
+Installer/background.tiff
+
+# Local tooling
+.claude/settings.local.json
+.DS_Store
+node_modules/
+
+# Local agent config and third-party reference images
+.claude/
+Brand/reference-*.png
