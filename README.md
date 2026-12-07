@@ -9,9 +9,10 @@
 A fast, native macOS disk-space analyzer: a sorted folder list, a map of blocks and a pie chart, all in one calm window.
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#requirements)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#requirements)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#requirements)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#building-from-source)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#languages)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 **English** ·
 [Русский](docs/i18n/README.ru.md) ·

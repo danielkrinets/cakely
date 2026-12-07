@@ -9,9 +9,10 @@
 macOS के लिए एक तेज़, नेटिव डिस्क-स्पेस एनालाइज़र: साइज़ के क्रम में फ़ोल्डर की लिस्ट, ब्लॉक का मैप और पाई चार्ट — सब एक शांत विंडो में।
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#सिस्टम-ज़रूरतें)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#सिस्टम-ज़रूरतें)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#सिस्टम-ज़रूरतें)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#सोर्स-से-बिल्ड-करें)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#भाषाएँ)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 [English](../../README.md) ·
 [Русский](README.ru.md) ·

@@ -9,9 +9,10 @@
 Быстрый нативный анализатор места на диске для macOS: список папок по размеру, карта из блоков и круговая диаграмма — всё в одном спокойном окне.
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#требования)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#требования)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#требования)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#сборка-из-исходников)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#языки)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 [English](../../README.md) ·
 **Русский** ·

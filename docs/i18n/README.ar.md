@@ -11,9 +11,10 @@
 أداة سريعة وأصلية لتحليل مساحة القرص على macOS: قائمة مجلدات مرتبة حسب الحجم، وخريطة من الكتل، ومخطط دائري، كلها في نافذة واحدة هادئة.
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#المتطلبات)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#المتطلبات)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#المتطلبات)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#البناء-من-المصدر)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#اللغات)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 [English](../../README.md) ·
 [Русский](README.ru.md) ·

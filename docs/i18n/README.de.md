@@ -9,9 +9,10 @@
 Ein schneller, nativer Speicherplatz-Analysator für macOS: eine sortierte Ordnerliste, eine Blockkarte und ein Kreisdiagramm, alles in einem ruhigen Fenster.
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#systemvoraussetzungen)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#systemvoraussetzungen)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#systemvoraussetzungen)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#aus-dem-quellcode-bauen)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#sprachen)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 [English](../../README.md) ·
 [Русский](README.ru.md) ·

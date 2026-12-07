@@ -11,9 +11,10 @@
 כלי מהיר ונייטיב ל־macOS לניתוח שטח הדיסק: רשימת תיקיות ממוינת לפי גודל, מפת בלוקים ותרשים עוגה — הכול בחלון אחד ורגוע.
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#דרישות)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#דרישות)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#דרישות)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#בנייה-מקוד-המקור)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#שפות)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 [English](../../README.md) ·
 [Русский](README.ru.md) ·

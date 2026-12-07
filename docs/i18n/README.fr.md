@@ -9,9 +9,10 @@
 Un analyseur d’espace disque rapide et natif pour macOS : une liste de dossiers triée, une carte de blocs et un graphique circulaire, le tout dans une seule fenêtre épurée.
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#configuration-requise)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#configuration-requise)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#configuration-requise)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#compiler-depuis-les-sources)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#langues)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 [English](../../README.md) ·
 [Русский](README.ru.md) ·

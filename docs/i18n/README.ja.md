@@ -9,9 +9,10 @@
 高速なネイティブ macOS ディスク容量アナライザ。サイズ順のフォルダリスト、ブロックマップ、円グラフを、落ち着いたひとつのウインドウにまとめました。
 
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)](#動作環境)
-[![Apple Silicon + Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-8AB4F8)](#動作環境)
+[![Apple Silicon + Intel](https://img.shields.io/badge/universal-Apple_Silicon_%7C_Intel-8AB4F8)](#動作環境)
 [![Swift](https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white)](#ソースからビルド)
 [![11 languages](https://img.shields.io/badge/languages-11-6FD3C4)](#言語)
+[![Free](https://img.shields.io/badge/price-free-6FD3C4)](#)
 
 [English](../../README.md) ·
 [Русский](README.ru.md) ·
